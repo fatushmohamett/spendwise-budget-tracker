@@ -1,0 +1,41 @@
+
+// SpendWise Budget Calculator
+
+// 1. Collect user input
+let budgetInput = prompt("Enter your monthly budget:");
+let expensesInput = prompt("Enter your total expenses:");
+
+// 2. Convert input into numbers
+let budget = Number(budgetInput);
+let expenses = Number(expensesInput);
+
+// 3. Create a reusable function
+function calculateBalance(budget, expenses) {
+    return budget - expenses;
+}
+
+// 4. Create a function to display results
+function showSummary() {
+    let balance = calculateBalance(budget, expenses);
+
+    console.log("===== SpendWise Summary =====");
+    console.log("Monthly Budget: " + budget);
+    console.log("Total Expenses: " + expenses);
+    console.log("Remaining Balance: " + balance);
+}
+
+// 5. Check input and run the program
+if (
+    budgetInput !== null &&
+    expensesInput !== null &&
+    budgetInput.trim() !== "" &&
+    expensesInput.trim() !== "" &&
+    Number.isFinite(budget) &&
+    Number.isFinite(expenses) &&
+    budget >= 0 &&
+    expenses >= 0
+) {
+    showSummary();
+} else {
+    console.log("Please enter valid positive numbers.");
+}
