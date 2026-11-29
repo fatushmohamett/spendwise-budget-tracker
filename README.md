@@ -1,39 +1,55 @@
-SpendWise – JavaScript Foundation
 
-Project Description
+# SpendWise - Interactive Budget Tracker
 
-SpendWise is a simple budgeting application that helps users calculate their remaining balance after expenses.
+## Project Description
+SpendWise is a personal budget and expense tracking application.
+It helps users manage their budget, add expenses, calculate
+their remaining balance, and monitor their spending.
 
-JavaScript Concepts Implemented
+## Improvements Made This Week
+- Added interactive budget management.
+- Added an expense form.
+- Added the ability to delete expenses.
+- Added automatic balance calculations.
+- Added budget status messages.
+- Added dynamic expense history.
 
-- Variables
-- Data types
-- User input using prompt()
-- Number conversion
-- Conditional statements (if/else)
-- Functions
-- Return statements
-- Console output
+## JavaScript Concepts Used
 
-How Variables Are Used
+### 1. Conditional Statements
+I used if, else if, and else statements to check budget
+conditions and display appropriate feedback.
 
-The "budget" variable stores the user's monthly budget, while "expenses" stores the total expenses.
+### 2. Arrays
+I used an expenses array to store multiple expense records.
 
-How User Input Is Collected
+### 3. Loops
+I used for and forEach loops to calculate total expenses
+and display expense records.
 
-The "prompt()" function asks users to enter their monthly budget and total expenses.
+### 4. DOM Manipulation
+I used textContent, innerHTML, createElement, and appendChild
+to update the dashboard dynamically.
 
-How Calculations Are Performed
+### 5. Events
+I used addEventListener to handle form submissions
+and delete button clicks.
 
-The application subtracts total expenses from the monthly budget to calculate the remaining balance.
+### 6. Challenges and Solutions
+One challenge was calculating the total expenses.
+I solved this by using a loop to process all records
+stored in the expenses array.
 
-How Functions Help Organize the Code
+Another challenge was updating the dashboard.
+I solved this by creating an updateDashboard() function.
 
-The "calculateBalance()" function performs the budget calculation. The "showSummary()" function displays the results in the browser console.
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
 
-Project Files
-
-- "index.html" – Website structure.
-- "style.css" – Website styling.
-- "script.js" – JavaScript functionality.
-- "README.md" – Project documentation.# spendwise-budget-tracker
+## Project Files
+- index.html
+- style.css
+- script.js
+- README.md
